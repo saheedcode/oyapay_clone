@@ -1,0 +1,108 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Glass Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+  integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+  crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #0f4c81, #0a3a63);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center relative overflow-hidden">
+
+  <!-- Background Glow Shapes 
+  <div class="absolute w-72 h-72 bg-blue-400 rounded-full blur-3xl opacity-20 top-10 left-10"></div>
+  <div class="absolute w-96 h-96 bg-blue-600 rounded-full blur-3xl opacity-20 bottom-10 right-10"></div>
+-->
+<!--Body image-->
+  <img class="absolute z-50 top-0" src="log2.png">
+  <img class="absolute z-50 w-18 left-80 h-12 opacity-20 top--40" src="Group (3).png">
+
+  <!-- Main Glass Container -->
+  <div class="relative w-[900px] h-[600px] bg-white/5 backdrop-blur-lg rounded-3xl shadow-2xl flex items-center
+   justify-center border border-white/10">
+
+<!--Body image-->
+   <img class="justify-right absolute right-10 bottom-5" src="logicon.png">
+   <img class="justify-right w-20 h-20 absolute right-12 bottom-18" src="iconlog.png">
+
+    <!-- Login Card -->
+    <div class="w-96 p-5 bg-white/10 backdrop-blur-xl rounded-2xl shadow-xl border border-white/20 text-white">
+
+      <h2 class="text-center text-lg mb-6 font-semibold tracking-wide">Your Logo</h2>
+
+      <h3 class="text-2xl font-bold mb-6">Login</h3>
+
+      <!-- Email -->
+      <div class="mb-4">
+        <label class="text-sm">Email</label>
+        <input 
+          type="email" 
+          placeholder="username@gmail.com"
+          class="w-full mt-1 px-4 py-2 rounded-lg bg-white/20 border border-white/20 
+          focus:outline-none focus:ring-2 focus:ring-blue-400 placeholder-gray-200 text-white"
+        >
+      </div>
+
+      <!-- Password -->
+      <div class="mb-2">
+        <label class="text-sm">Password</label>
+        <input 
+          type="password" 
+          placeholder="Password"
+          class="w-full mt-1 px-4 py-2 rounded-lg bg-white/20 border border-white/20
+           focus:outline-none focus:ring-2 focus:ring-blue-400 placeholder-gray-200 text-white required"
+        >
+      </div>
+
+      <div class="text-left text-xs mb-4 text-blue-200 cursor-pointer hover:underline">
+        Forgot Password?
+      </div>
+
+      <!-- Button -->
+      <button class="w-full bg-blue-900 hover:bg-blue-800 transition duration-300 py-2 
+      rounded-lg font-semibold shadow-lg">
+        Sign in
+      </button>
+
+      <!-- Divider -->
+      <div class="text-center text-xs mt-6 mb-4 text-gray-300">
+        or continue with
+      </div>
+
+      <!-- Social Buttons -->
+      <div class="flex justify-center gap-4">
+        <button class="bg-white text-black px-4 py-2 rounded-lg shadow">
+            <a class="text-yellow-400" href="" > <i class="fab fa-google" style="font-size: 1.8em;"></i></a>
+        </button>
+        <button class="bg-white text-black px-4 py-2 rounded-lg shadow">
+            <a class="text-black" href="" > <i class="fab fa-github" style="font-size: 1.8em;"></i></a>
+        </button>
+        <button class="bg-white text-black px-4 py-2 rounded-lg shadow">
+            <a class="text-blue-400" href="" > <i class="fab fa-facebook" style="font-size: 1.8em;"></i></a>
+        </button>
+      </div>
+
+      <!-- Register -->
+      <p class="text-center text-xs mt-6 text-gray-300">
+        Don’t have an account?
+        <span class="text-blue-300 cursor-pointer hover:underline">
+          Register for free
+        </span>
+      </p>
+
+    </div>
+  </div>
+
+</body>
+</html>
